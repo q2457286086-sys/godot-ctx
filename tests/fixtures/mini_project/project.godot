@@ -1,0 +1,9 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+config/name="MiniFixture"
+run/main_scene="res://main.tscn"
+
+[autoload]
+GameState="*res://game_state.gd"

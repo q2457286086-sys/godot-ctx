@@ -1,0 +1,26 @@
+[gd_scene load_steps=3 format=3 uid="uid://minifixture1"]
+
+[ext_resource type="Script" path="res://main.gd" id="1_abc"]
+[ext_resource type="PackedScene" path="res://enemy.tscn" id="2_def"]
+
+[sub_resource type="Animation" id="Animation_xyz"]
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:position")
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"values": [Vector2(0, 0), Vector2(10, 5), Vector2(20, 0)]
+}
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_abc")
+position = Vector2(100, 200)
+
+[node name="Enemy" parent="." instance=ExtResource("2_def")]
+
+[node name="Anim" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("Animation_xyz")
+}
+
+[connection signal="ready" from="." to="." method="_on_ready"]

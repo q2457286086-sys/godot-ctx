@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://minifixture2"]
+
+[ext_resource type="Script" path="res://enemy.gd" id="1_ghi"]
+
+[node name="Enemy" type="CharacterBody2D" groups=["enemies"]]
+script = ExtResource("1_ghi")
+collision_layer = 2
+collision_mask = 1

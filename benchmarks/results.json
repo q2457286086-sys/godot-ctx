@@ -1,0 +1,378 @@
+[
+  {
+    "project_dir": "projects/tps-demo",
+    "file_count": 106,
+    "counts_by_type": {
+      "tres": 73,
+      "gd": 15,
+      "tscn": 17,
+      "project.godot": 1
+    },
+    "total_tokens": 1749314,
+    "tokens_by_type": {
+      "tres": 17760,
+      "gd": 15437,
+      "tscn": 1712173,
+      "project.godot": 3944
+    },
+    "top10": [
+      {
+        "path": "enemies/red_robot/red_robot.tscn",
+        "type": "tscn",
+        "tokens": 1600158,
+        "bytes": 2681292
+      },
+      {
+        "path": "level/geometry/scenes/structure.tscn",
+        "type": "tscn",
+        "tokens": 45660,
+        "bytes": 104781
+      },
+      {
+        "path": "player/player.tscn",
+        "type": "tscn",
+        "tokens": 12235,
+        "bytes": 31831
+      },
+      {
+        "path": "menu/menu.tscn",
+        "type": "tscn",
+        "tokens": 8939,
+        "bytes": 27363
+      },
+      {
+        "path": "level/geometry/scenes/collision/radial_colliders.tscn",
+        "type": "tscn",
+        "tokens": 8016,
+        "bytes": 18436
+      },
+      {
+        "path": "player/bullet/bullet.tscn",
+        "type": "tscn",
+        "tokens": 6613,
+        "bytes": 18738
+      },
+      {
+        "path": "level/geometry/scenes/props.tscn",
+        "type": "tscn",
+        "tokens": 5920,
+        "bytes": 13665
+      },
+      {
+        "path": "level/level.tscn",
+        "type": "tscn",
+        "tokens": 5697,
+        "bytes": 13707
+      },
+      {
+        "path": "menu/menu.gd",
+        "type": "gd",
+        "tokens": 5512,
+        "bytes": 21530
+      },
+      {
+        "path": "level/geometry/scenes/core.tscn",
+        "type": "tscn",
+        "tokens": 4968,
+        "bytes": 13483
+      }
+    ],
+    "tscn_noise": {
+      "tscn_total_tokens": 1712173,
+      "sub_resource_tokens": 1609154,
+      "uid_tokens": 4713,
+      "transform_tokens": 45301,
+      "noise_union_tokens": 1659168
+    },
+    "slim_total_tokens": 33232,
+    "slim_by_type": {
+      "tres": 292,
+      "gd": 1090,
+      "tscn": 28328,
+      "project.godot": 3522
+    },
+    "savings_pct": 98.1002838827106
+  },
+  {
+    "project_dir": "projects/godot-demo-projects/3d/platformer",
+    "file_count": 26,
+    "counts_by_type": {
+      "gd": 8,
+      "tscn": 8,
+      "tres": 9,
+      "project.godot": 1
+    },
+    "total_tokens": 94191,
+    "tokens_by_type": {
+      "gd": 4960,
+      "tscn": 79143,
+      "tres": 6605,
+      "project.godot": 3483
+    },
+    "top10": [
+      {
+        "path": "stage/stage.tscn",
+        "type": "tscn",
+        "tokens": 34544,
+        "bytes": 58888
+      },
+      {
+        "path": "enemy/enemy.tscn",
+        "type": "tscn",
+        "tokens": 29622,
+        "bytes": 52939
+      },
+      {
+        "path": "game.tscn",
+        "type": "tscn",
+        "tokens": 6494,
+        "bytes": 14541
+      },
+      {
+        "path": "stage/tiles.tres",
+        "type": "tres",
+        "tokens": 5809,
+        "bytes": 12789
+      },
+      {
+        "path": "project.godot",
+        "type": "project.godot",
+        "tokens": 3483,
+        "bytes": 12570
+      },
+      {
+        "path": "coin/coin.tscn",
+        "type": "tscn",
+        "tokens": 2747,
+        "bytes": 7599
+      },
+      {
+        "path": "player/player.tscn",
+        "type": "tscn",
+        "tokens": 2735,
+        "bytes": 7656
+      },
+      {
+        "path": "player/bullet/bullet.tscn",
+        "type": "tscn",
+        "tokens": 1752,
+        "bytes": 4812
+      },
+      {
+        "path": "player/player.gd",
+        "type": "gd",
+        "tokens": 1744,
+        "bytes": 6337
+      },
+      {
+        "path": "touch_screen_ui/virtual_joystick/virtual_joystick.gd",
+        "type": "gd",
+        "tokens": 1496,
+        "bytes": 6062
+      }
+    ],
+    "tscn_noise": {
+      "tscn_total_tokens": 79143,
+      "sub_resource_tokens": 32492,
+      "uid_tokens": 1383,
+      "transform_tokens": 5580,
+      "noise_union_tokens": 39455
+    },
+    "slim_total_tokens": 7932,
+    "slim_by_type": {
+      "gd": 479,
+      "tscn": 4286,
+      "tres": 36,
+      "project.godot": 3131
+    },
+    "savings_pct": 91.5788132624136
+  },
+  {
+    "project_dir": "projects/godot-demo-projects/2d/platformer",
+    "file_count": 30,
+    "counts_by_type": {
+      "tres": 5,
+      "gd": 10,
+      "tscn": 14,
+      "project.godot": 1
+    },
+    "total_tokens": 56125,
+    "tokens_by_type": {
+      "tres": 14016,
+      "gd": 2343,
+      "tscn": 36046,
+      "project.godot": 3720
+    },
+    "top10": [
+      {
+        "path": "level/level.tscn",
+        "type": "tscn",
+        "tokens": 19676,
+        "bytes": 56360
+      },
+      {
+        "path": "level/tileset.tres",
+        "type": "tres",
+        "tokens": 12146,
+        "bytes": 25320
+      },
+      {
+        "path": "project.godot",
+        "type": "project.godot",
+        "tokens": 3720,
+        "bytes": 13424
+      },
+      {
+        "path": "enemy/enemy.tscn",
+        "type": "tscn",
+        "tokens": 3123,
+        "bytes": 8427
+      },
+      {
+        "path": "player/player.tscn",
+        "type": "tscn",
+        "tokens": 2638,
+        "bytes": 7281
+      },
+      {
+        "path": "level/platforms/platform.tscn",
+        "type": "tscn",
+        "tokens": 1853,
+        "bytes": 5285
+      },
+      {
+        "path": "level/background/parallax_background.tscn",
+        "type": "tscn",
+        "tokens": 1841,
+        "bytes": 5496
+      },
+      {
+        "path": "level/coin.tscn",
+        "type": "tscn",
+        "tokens": 1743,
+        "bytes": 4885
+      },
+      {
+        "path": "player/bullet.tscn",
+        "type": "tscn",
+        "tokens": 1310,
+        "bytes": 3830
+      },
+      {
+        "path": "gui/coins_counter.tscn",
+        "type": "tscn",
+        "tokens": 1188,
+        "bytes": 3463
+      }
+    ],
+    "tscn_noise": {
+      "tscn_total_tokens": 36046,
+      "sub_resource_tokens": 7481,
+      "uid_tokens": 2794,
+      "transform_tokens": 0,
+      "noise_union_tokens": 10275
+    },
+    "slim_total_tokens": 14074,
+    "slim_by_type": {
+      "tres": 20,
+      "gd": 334,
+      "tscn": 10497,
+      "project.godot": 3223
+    },
+    "savings_pct": 74.92383073496659
+  },
+  {
+    "project_dir": "projects/godot-demo-projects/3d/squash_the_creeps",
+    "file_count": 15,
+    "counts_by_type": {
+      "gd": 4,
+      "tscn": 4,
+      "tres": 6,
+      "project.godot": 1
+    },
+    "total_tokens": 8947,
+    "tokens_by_type": {
+      "gd": 1364,
+      "tscn": 5592,
+      "tres": 570,
+      "project.godot": 1421
+    },
+    "top10": [
+      {
+        "path": "Main.tscn",
+        "type": "tscn",
+        "tokens": 2829,
+        "bytes": 7227
+      },
+      {
+        "path": "project.godot",
+        "type": "project.godot",
+        "tokens": 1421,
+        "bytes": 5194
+      },
+      {
+        "path": "Mob.tscn",
+        "type": "tscn",
+        "tokens": 1359,
+        "bytes": 3402
+      },
+      {
+        "path": "Player.tscn",
+        "type": "tscn",
+        "tokens": 1315,
+        "bytes": 3438
+      },
+      {
+        "path": "Player.gd",
+        "type": "gd",
+        "tokens": 636,
+        "bytes": 2561
+      },
+      {
+        "path": "Main.gd",
+        "type": "gd",
+        "tokens": 389,
+        "bytes": 1581
+      },
+      {
+        "path": "Mob.gd",
+        "type": "gd",
+        "tokens": 305,
+        "bytes": 1276
+      },
+      {
+        "path": "art/eye.tres",
+        "type": "tres",
+        "tokens": 126,
+        "bytes": 306
+      },
+      {
+        "path": "art/mob_eye.tres",
+        "type": "tres",
+        "tokens": 126,
+        "bytes": 313
+      },
+      {
+        "path": "MusicPlayer.tscn",
+        "type": "tscn",
+        "tokens": 89,
+        "bytes": 273
+      }
+    ],
+    "tscn_noise": {
+      "tscn_total_tokens": 5592,
+      "sub_resource_tokens": 1405,
+      "uid_tokens": 423,
+      "transform_tokens": 1602,
+      "noise_union_tokens": 3430
+    },
+    "slim_total_tokens": 2759,
+    "slim_by_type": {
+      "gd": 178,
+      "tscn": 1382,
+      "tres": 24,
+      "project.godot": 1175
+    },
+    "savings_pct": 69.16284788197162
+  }
+]

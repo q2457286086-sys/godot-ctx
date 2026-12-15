@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "godot-ctx"
+version = "0.1.0"
+description = "Profile where AI coding agents burn tokens in a Godot 4 project — before you pay for it in quota."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["tiktoken"]
+
+[project.scripts]
+godot-ctx = "godot_ctx:main"
+
+[tool.setuptools]
+packages = ["godot_ctx"]
+package-dir = { "" = "src" }
+
+[tool.setuptools.package-data]
+godot_ctx = ["*.tiktoken"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501"]
+"benchmarks/*" = ["E501"]

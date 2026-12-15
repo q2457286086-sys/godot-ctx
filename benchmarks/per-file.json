@@ -1,0 +1,911 @@
+[
+  {
+    "project_dir": "projects/tps-demo",
+    "total_tokens": 1749314,
+    "per_file": [
+      {
+        "path": "default_bus_layout.tres",
+        "type": "tres",
+        "tokens": 294
+      },
+      {
+        "path": "door/door.gd",
+        "type": "gd",
+        "tokens": 69
+      },
+      {
+        "path": "door/door.tscn",
+        "type": "tscn",
+        "tokens": 577
+      },
+      {
+        "path": "door/model/door.tres",
+        "type": "tres",
+        "tokens": 297
+      },
+      {
+        "path": "door/model/door_unlockedemission.tres",
+        "type": "tres",
+        "tokens": 74
+      },
+      {
+        "path": "effects_shared/blob_shadow.tres",
+        "type": "tres",
+        "tokens": 158
+      },
+      {
+        "path": "enemies/red_robot/laser/EmberTrailCutoff.tres",
+        "type": "tres",
+        "tokens": 838
+      },
+      {
+        "path": "enemies/red_robot/laser/EmbersColorOverLife.tres",
+        "type": "tres",
+        "tokens": 112
+      },
+      {
+        "path": "enemies/red_robot/laser/LaserBodyNoise.tres",
+        "type": "tres",
+        "tokens": 64
+      },
+      {
+        "path": "enemies/red_robot/laser/LaserMaterial.tres",
+        "type": "tres",
+        "tokens": 241
+      },
+      {
+        "path": "enemies/red_robot/laser/impact_effect/EmissionEmbers.tres",
+        "type": "tres",
+        "tokens": 115
+      },
+      {
+        "path": "enemies/red_robot/laser/impact_effect/blast.gd",
+        "type": "gd",
+        "tokens": 91
+      },
+      {
+        "path": "enemies/red_robot/laser/impact_effect/impact_effect.tscn",
+        "type": "tscn",
+        "tokens": 2979
+      },
+      {
+        "path": "enemies/red_robot/laser/smoke.tres",
+        "type": "tres",
+        "tokens": 206
+      },
+      {
+        "path": "enemies/red_robot/model/EvilRobo.tres",
+        "type": "tres",
+        "tokens": 311
+      },
+      {
+        "path": "enemies/red_robot/model/ShadelessBlack.tres",
+        "type": "tres",
+        "tokens": 63
+      },
+      {
+        "path": "enemies/red_robot/parts/EvilRobo.tres",
+        "type": "tres",
+        "tokens": 1390
+      },
+      {
+        "path": "enemies/red_robot/parts/part.gd",
+        "type": "gd",
+        "tokens": 461
+      },
+      {
+        "path": "enemies/red_robot/parts/part_disappear_effect/part_disappear.gd",
+        "type": "gd",
+        "tokens": 62
+      },
+      {
+        "path": "enemies/red_robot/parts/part_disappear_effect/part_disappear.tscn",
+        "type": "tscn",
+        "tokens": 959
+      },
+      {
+        "path": "enemies/red_robot/parts/sparks_effect/SparkMaterial.tres",
+        "type": "tres",
+        "tokens": 104
+      },
+      {
+        "path": "enemies/red_robot/red_robot.gd",
+        "type": "gd",
+        "tokens": 2599
+      },
+      {
+        "path": "enemies/red_robot/red_robot.tscn",
+        "type": "tscn",
+        "tokens": 1600158
+      },
+      {
+        "path": "level/debug.gd",
+        "type": "gd",
+        "tokens": 163
+      },
+      {
+        "path": "level/forklift/flying_forklift.gd",
+        "type": "gd",
+        "tokens": 150
+      },
+      {
+        "path": "level/forklift/flying_forklift.tres",
+        "type": "tres",
+        "tokens": 308
+      },
+      {
+        "path": "level/forklift/flying_forklift.tscn",
+        "type": "tscn",
+        "tokens": 1723
+      },
+      {
+        "path": "level/forklift/mid_cargo_box.tres",
+        "type": "tres",
+        "tokens": 253
+      },
+      {
+        "path": "level/geometry/environment.tres",
+        "type": "tres",
+        "tokens": 363
+      },
+      {
+        "path": "level/geometry/models/Test-emitter-mat.tres",
+        "type": "tres",
+        "tokens": 964
+      },
+      {
+        "path": "level/geometry/models/column.tres",
+        "type": "tres",
+        "tokens": 239
+      },
+      {
+        "path": "level/geometry/models/container2.tres",
+        "type": "tres",
+        "tokens": 239
+      },
+      {
+        "path": "level/geometry/models/container3.tres",
+        "type": "tres",
+        "tokens": 240
+      },
+      {
+        "path": "level/geometry/models/container4.tres",
+        "type": "tres",
+        "tokens": 265
+      },
+      {
+        "path": "level/geometry/models/cycles_glow_orange.tres",
+        "type": "tres",
+        "tokens": 78
+      },
+      {
+        "path": "level/geometry/models/door.tres",
+        "type": "tres",
+        "tokens": 304
+      },
+      {
+        "path": "level/geometry/models/door_reactor.tres",
+        "type": "tres",
+        "tokens": 309
+      },
+      {
+        "path": "level/geometry/models/flat_emitter_blue.tres",
+        "type": "tres",
+        "tokens": 105
+      },
+      {
+        "path": "level/geometry/models/flat_emitter_orange.tres",
+        "type": "tres",
+        "tokens": 94
+      },
+      {
+        "path": "level/geometry/models/flat_emitter_orange_dull.tres",
+        "type": "tres",
+        "tokens": 120
+      },
+      {
+        "path": "level/geometry/models/flat_emitter_powerful_white.tres",
+        "type": "tres",
+        "tokens": 122
+      },
+      {
+        "path": "level/geometry/models/flat_emitter_red.tres",
+        "type": "tres",
+        "tokens": 71
+      },
+      {
+        "path": "level/geometry/models/flat_emitter_white.tres",
+        "type": "tres",
+        "tokens": 110
+      },
+      {
+        "path": "level/geometry/models/flat_silver_metal.tres",
+        "type": "tres",
+        "tokens": 82
+      },
+      {
+        "path": "level/geometry/models/floor_grate_wholes.tres",
+        "type": "tres",
+        "tokens": 281
+      },
+      {
+        "path": "level/geometry/models/light_shafts.tres",
+        "type": "tres",
+        "tokens": 320
+      },
+      {
+        "path": "level/geometry/models/mid_cargo_box.tres",
+        "type": "tres",
+        "tokens": 255
+      },
+      {
+        "path": "level/geometry/models/reactor_cylinder.tres",
+        "type": "tres",
+        "tokens": 320
+      },
+      {
+        "path": "level/geometry/models/reactor_emitter.tres",
+        "type": "tres",
+        "tokens": 244
+      },
+      {
+        "path": "level/geometry/models/scifi_car.tres",
+        "type": "tres",
+        "tokens": 306
+      },
+      {
+        "path": "level/geometry/models/scifi_car_glass.tres",
+        "type": "tres",
+        "tokens": 91
+      },
+      {
+        "path": "level/geometry/models/set_asphalt.tres",
+        "type": "tres",
+        "tokens": 250
+      },
+      {
+        "path": "level/geometry/models/tile_anti_slip_metal.tres",
+        "type": "tres",
+        "tokens": 269
+      },
+      {
+        "path": "level/geometry/models/tile_black_plastic.tres",
+        "type": "tres",
+        "tokens": 82
+      },
+      {
+        "path": "level/geometry/models/tile_carbon_fiber.tres",
+        "type": "tres",
+        "tokens": 264
+      },
+      {
+        "path": "level/geometry/models/tile_default_metal.tres",
+        "type": "tres",
+        "tokens": 252
+      },
+      {
+        "path": "level/geometry/models/tile_glass.tres",
+        "type": "tres",
+        "tokens": 354
+      },
+      {
+        "path": "level/geometry/models/tile_metal_pillars.tres",
+        "type": "tres",
+        "tokens": 256
+      },
+      {
+        "path": "level/geometry/models/tile_painted_gun_metal.tres",
+        "type": "tres",
+        "tokens": 266
+      },
+      {
+        "path": "level/geometry/models/tile_rivet_panels.tres",
+        "type": "tres",
+        "tokens": 256
+      },
+      {
+        "path": "level/geometry/models/tile_scifi_floor_panel.tres",
+        "type": "tres",
+        "tokens": 256
+      },
+      {
+        "path": "level/geometry/models/tile_silver_metal.tres",
+        "type": "tres",
+        "tokens": 89
+      },
+      {
+        "path": "level/geometry/models/tile_simple_floor.tres",
+        "type": "tres",
+        "tokens": 255
+      },
+      {
+        "path": "level/geometry/models/tile_steel.tres",
+        "type": "tres",
+        "tokens": 50
+      },
+      {
+        "path": "level/geometry/models/tile_tech_panels.tres",
+        "type": "tres",
+        "tokens": 256
+      },
+      {
+        "path": "level/geometry/models/tile_tech_panels_color.tres",
+        "type": "tres",
+        "tokens": 262
+      },
+      {
+        "path": "level/geometry/models/train_inner.tres",
+        "type": "tres",
+        "tokens": 87
+      },
+      {
+        "path": "level/geometry/models/train_texture.tres",
+        "type": "tres",
+        "tokens": 238
+      },
+      {
+        "path": "level/geometry/models/trim_emission_lights.tres",
+        "type": "tres",
+        "tokens": 326
+      },
+      {
+        "path": "level/geometry/models/trim_misc_1.tres",
+        "type": "tres",
+        "tokens": 264
+      },
+      {
+        "path": "level/geometry/models/trim_misc_2.tres",
+        "type": "tres",
+        "tokens": 255
+      },
+      {
+        "path": "level/geometry/models/trim_pipes.tres",
+        "type": "tres",
+        "tokens": 92
+      },
+      {
+        "path": "level/geometry/models/trim_rail_pipe.tres",
+        "type": "tres",
+        "tokens": 74
+      },
+      {
+        "path": "level/geometry/scenes/collision/radial_colliders.tscn",
+        "type": "tscn",
+        "tokens": 8016
+      },
+      {
+        "path": "level/geometry/scenes/collision/radial_player_only.tscn",
+        "type": "tscn",
+        "tokens": 1642
+      },
+      {
+        "path": "level/geometry/scenes/collision/stair_pillar.tscn",
+        "type": "tscn",
+        "tokens": 3511
+      },
+      {
+        "path": "level/geometry/scenes/core.tscn",
+        "type": "tscn",
+        "tokens": 4968
+      },
+      {
+        "path": "level/geometry/scenes/lights.tscn",
+        "type": "tscn",
+        "tokens": 2498
+      },
+      {
+        "path": "level/geometry/scenes/props.tscn",
+        "type": "tscn",
+        "tokens": 5920
+      },
+      {
+        "path": "level/geometry/scenes/structure.tscn",
+        "type": "tscn",
+        "tokens": 45660
+      },
+      {
+        "path": "level/level.gd",
+        "type": "gd",
+        "tokens": 1101
+      },
+      {
+        "path": "level/level.tscn",
+        "type": "tscn",
+        "tokens": 5697
+      },
+      {
+        "path": "main/main.gd",
+        "type": "gd",
+        "tokens": 228
+      },
+      {
+        "path": "main/main.tscn",
+        "type": "tscn",
+        "tokens": 78
+      },
+      {
+        "path": "menu/button_action_pressed.tres",
+        "type": "tres",
+        "tokens": 152
+      },
+      {
+        "path": "menu/button_focus.tres",
+        "type": "tres",
+        "tokens": 167
+      },
+      {
+        "path": "menu/button_font.tres",
+        "type": "tres",
+        "tokens": 294
+      },
+      {
+        "path": "menu/button_hover.tres",
+        "type": "tres",
+        "tokens": 199
+      },
+      {
+        "path": "menu/button_normal.tres",
+        "type": "tres",
+        "tokens": 195
+      },
+      {
+        "path": "menu/button_pressed.tres",
+        "type": "tres",
+        "tokens": 206
+      },
+      {
+        "path": "menu/menu.gd",
+        "type": "gd",
+        "tokens": 5512
+      },
+      {
+        "path": "menu/menu.tscn",
+        "type": "tscn",
+        "tokens": 8939
+      },
+      {
+        "path": "menu/settings.gd",
+        "type": "gd",
+        "tokens": 1114
+      },
+      {
+        "path": "player/audio/step_random_pitch.tres",
+        "type": "tres",
+        "tokens": 80
+      },
+      {
+        "path": "player/bullet/bullet.gd",
+        "type": "gd",
+        "tokens": 338
+      },
+      {
+        "path": "player/bullet/bullet.tscn",
+        "type": "tscn",
+        "tokens": 6613
+      },
+      {
+        "path": "player/bullet/bullet_material.tres",
+        "type": "tres",
+        "tokens": 71
+      },
+      {
+        "path": "player/bullet/effect/BlastMaterial.tres",
+        "type": "tres",
+        "tokens": 706
+      },
+      {
+        "path": "player/bullet/effect/light_rays_material.tres",
+        "type": "tres",
+        "tokens": 126
+      },
+      {
+        "path": "player/camera_noise_shake_effect.gd",
+        "type": "gd",
+        "tokens": 533
+      },
+      {
+        "path": "player/model/playerobot.tres",
+        "type": "tres",
+        "tokens": 316
+      },
+      {
+        "path": "player/model/robotemitter.tres",
+        "type": "tres",
+        "tokens": 145
+      },
+      {
+        "path": "player/player.gd",
+        "type": "gd",
+        "tokens": 1727
+      },
+      {
+        "path": "player/player.tscn",
+        "type": "tscn",
+        "tokens": 12235
+      },
+      {
+        "path": "player/player_input.gd",
+        "type": "gd",
+        "tokens": 1289
+      },
+      {
+        "path": "project.godot",
+        "type": "project.godot",
+        "tokens": 3944
+      }
+    ]
+  },
+  {
+    "project_dir": "projects/godot-demo-projects/3d/platformer",
+    "total_tokens": 94191,
+    "per_file": [
+      {
+        "path": "coin/coin.gd",
+        "type": "gd",
+        "tokens": 97
+      },
+      {
+        "path": "coin/coin.tscn",
+        "type": "tscn",
+        "tokens": 2747
+      },
+      {
+        "path": "coin/coin_material.tres",
+        "type": "tres",
+        "tokens": 113
+      },
+      {
+        "path": "default_bus_layout.tres",
+        "type": "tres",
+        "tokens": 29
+      },
+      {
+        "path": "enemy/enemy.gd",
+        "type": "gd",
+        "tokens": 614
+      },
+      {
+        "path": "enemy/enemy.tscn",
+        "type": "tscn",
+        "tokens": 29622
+      },
+      {
+        "path": "game.tscn",
+        "type": "tscn",
+        "tokens": 6494
+      },
+      {
+        "path": "particle_material.tres",
+        "type": "tres",
+        "tokens": 189
+      },
+      {
+        "path": "player/bullet/bullet.gd",
+        "type": "gd",
+        "tokens": 59
+      },
+      {
+        "path": "player/bullet/bullet.tscn",
+        "type": "tscn",
+        "tokens": 1752
+      },
+      {
+        "path": "player/follow_camera.gd",
+        "type": "gd",
+        "tokens": 758
+      },
+      {
+        "path": "player/player.gd",
+        "type": "gd",
+        "tokens": 1744
+      },
+      {
+        "path": "player/player.tscn",
+        "type": "tscn",
+        "tokens": 2735
+      },
+      {
+        "path": "player/player_glow.tres",
+        "type": "tres",
+        "tokens": 113
+      },
+      {
+        "path": "player/player_gray.tres",
+        "type": "tres",
+        "tokens": 115
+      },
+      {
+        "path": "project.godot",
+        "type": "project.godot",
+        "tokens": 3483
+      },
+      {
+        "path": "stage/collision/box.tres",
+        "type": "tres",
+        "tokens": 42
+      },
+      {
+        "path": "stage/collision/trunk.tres",
+        "type": "tres",
+        "tokens": 46
+      },
+      {
+        "path": "stage/stage.gd",
+        "type": "gd",
+        "tokens": 167
+      },
+      {
+        "path": "stage/stage.tscn",
+        "type": "tscn",
+        "tokens": 34544
+      },
+      {
+        "path": "stage/tile_material.tres",
+        "type": "tres",
+        "tokens": 149
+      },
+      {
+        "path": "stage/tiles.tres",
+        "type": "tres",
+        "tokens": 5809
+      },
+      {
+        "path": "touch_screen_ui.gd",
+        "type": "gd",
+        "tokens": 25
+      },
+      {
+        "path": "touch_screen_ui/touch_screen_ui.tscn",
+        "type": "tscn",
+        "tokens": 710
+      },
+      {
+        "path": "touch_screen_ui/virtual_joystick/virtual_joystick.gd",
+        "type": "gd",
+        "tokens": 1496
+      },
+      {
+        "path": "touch_screen_ui/virtual_joystick/virtual_joystick_scene.tscn",
+        "type": "tscn",
+        "tokens": 539
+      }
+    ]
+  },
+  {
+    "project_dir": "projects/godot-demo-projects/2d/platformer",
+    "total_tokens": 56125,
+    "per_file": [
+      {
+        "path": "default_bus_layout.tres",
+        "type": "tres",
+        "tokens": 42
+      },
+      {
+        "path": "enemy/enemy.gd",
+        "type": "gd",
+        "tokens": 366
+      },
+      {
+        "path": "enemy/enemy.tscn",
+        "type": "tscn",
+        "tokens": 3123
+      },
+      {
+        "path": "game.gd",
+        "type": "gd",
+        "tokens": 185
+      },
+      {
+        "path": "game_singleplayer.tscn",
+        "type": "tscn",
+        "tokens": 349
+      },
+      {
+        "path": "game_splitscreen.gd",
+        "type": "gd",
+        "tokens": 81
+      },
+      {
+        "path": "game_splitscreen.tscn",
+        "type": "tscn",
+        "tokens": 1178
+      },
+      {
+        "path": "gui/coins_counter.gd",
+        "type": "gd",
+        "tokens": 93
+      },
+      {
+        "path": "gui/coins_counter.tscn",
+        "type": "tscn",
+        "tokens": 1188
+      },
+      {
+        "path": "gui/kenney_mini_square.tres",
+        "type": "tres",
+        "tokens": 238
+      },
+      {
+        "path": "gui/pause_menu.gd",
+        "type": "gd",
+        "tokens": 499
+      },
+      {
+        "path": "gui/pause_menu.tscn",
+        "type": "tscn",
+        "tokens": 685
+      },
+      {
+        "path": "gui/pause_menu_singleplayer.tscn",
+        "type": "tscn",
+        "tokens": 179
+      },
+      {
+        "path": "gui/pause_menu_splitscreen.tscn",
+        "type": "tscn",
+        "tokens": 178
+      },
+      {
+        "path": "gui/theme.tres",
+        "type": "tres",
+        "tokens": 918
+      },
+      {
+        "path": "level/background/parallax_background.tscn",
+        "type": "tscn",
+        "tokens": 1841
+      },
+      {
+        "path": "level/coin.gd",
+        "type": "gd",
+        "tokens": 66
+      },
+      {
+        "path": "level/coin.tscn",
+        "type": "tscn",
+        "tokens": 1743
+      },
+      {
+        "path": "level/level.gd",
+        "type": "gd",
+        "tokens": 92
+      },
+      {
+        "path": "level/level.tscn",
+        "type": "tscn",
+        "tokens": 19676
+      },
+      {
+        "path": "level/platforms/platform.tscn",
+        "type": "tscn",
+        "tokens": 1853
+      },
+      {
+        "path": "level/props/wind_sway.tres",
+        "type": "tres",
+        "tokens": 672
+      },
+      {
+        "path": "level/tileset.tres",
+        "type": "tres",
+        "tokens": 12146
+      },
+      {
+        "path": "music.tscn",
+        "type": "tscn",
+        "tokens": 105
+      },
+      {
+        "path": "player/bullet.gd",
+        "type": "gd",
+        "tokens": 63
+      },
+      {
+        "path": "player/bullet.tscn",
+        "type": "tscn",
+        "tokens": 1310
+      },
+      {
+        "path": "player/gun.gd",
+        "type": "gd",
+        "tokens": 185
+      },
+      {
+        "path": "player/player.gd",
+        "type": "gd",
+        "tokens": 713
+      },
+      {
+        "path": "player/player.tscn",
+        "type": "tscn",
+        "tokens": 2638
+      },
+      {
+        "path": "project.godot",
+        "type": "project.godot",
+        "tokens": 3720
+      }
+    ]
+  },
+  {
+    "project_dir": "projects/godot-demo-projects/3d/squash_the_creeps",
+    "total_tokens": 8947,
+    "per_file": [
+      {
+        "path": "Main.gd",
+        "type": "gd",
+        "tokens": 389
+      },
+      {
+        "path": "Main.tscn",
+        "type": "tscn",
+        "tokens": 2829
+      },
+      {
+        "path": "Mob.gd",
+        "type": "gd",
+        "tokens": 305
+      },
+      {
+        "path": "Mob.tscn",
+        "type": "tscn",
+        "tokens": 1359
+      },
+      {
+        "path": "MusicPlayer.tscn",
+        "type": "tscn",
+        "tokens": 89
+      },
+      {
+        "path": "Player.gd",
+        "type": "gd",
+        "tokens": 636
+      },
+      {
+        "path": "Player.tscn",
+        "type": "tscn",
+        "tokens": 1315
+      },
+      {
+        "path": "ScoreLabel.gd",
+        "type": "gd",
+        "tokens": 34
+      },
+      {
+        "path": "art/body.tres",
+        "type": "tres",
+        "tokens": 81
+      },
+      {
+        "path": "art/eye.tres",
+        "type": "tres",
+        "tokens": 126
+      },
+      {
+        "path": "art/mob_body.tres",
+        "type": "tres",
+        "tokens": 77
+      },
+      {
+        "path": "art/mob_eye.tres",
+        "type": "tres",
+        "tokens": 126
+      },
+      {
+        "path": "art/pupil.tres",
+        "type": "tres",
+        "tokens": 89
+      },
+      {
+        "path": "project.godot",
+        "type": "project.godot",
+        "tokens": 1421
+      },
+      {
+        "path": "ui_theme.tres",
+        "type": "tres",
+        "tokens": 71
+      }
+    ]
+  }
+]
