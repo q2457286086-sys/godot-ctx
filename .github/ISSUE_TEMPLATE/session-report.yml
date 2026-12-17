@@ -1,0 +1,149 @@
+name: Session report (5-8 min)
+description: Tell us how a recent AI-agent session on your Godot project actually went. "That never happens to me" is a useful answer too.
+title: "[Session report] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for considering this. We're talking to people who use AI
+        agents with Godot about how their sessions actually go, including
+        when things break. Not selling anything.
+
+        - The core questions take about **5-8 minutes**. Short answers are
+          fine; one concrete recent example beats a general summary.
+        - **"That never happens to me" is a genuinely useful answer.**
+          Please answer even if your sessions usually go fine.
+        - Answers are posted as a **public GitHub issue** under your
+          GitHub username. Please don't paste private code, full file
+          paths, or anything sensitive, and please don't attach project
+          files — renamed details (File A/B/C) are perfect.
+        - We may quote answers anonymously in research notes. To have
+          your issue deleted, comment on it asking for deletion and we
+          will remove it from the repo (email notifications already sent
+          can't be recalled).
+        - AI assistance is used in this research; any numbers mentioned
+          are reproducible from this open repo.
+        - Timing: submitting before **12:00 noon CST** helps most for
+          our current review round; later submissions are still welcome
+          and will be used for follow-up research.
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Before you start
+      options:
+        - label: I understand my answers will be public under my GitHub username, may be quoted anonymously, and I can ask for my issue to be deleted at any time.
+          required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: How did you get here?
+      description: Just so we can tell which channels reach people. This does not affect how your answers are read.
+      options:
+        - Cursor forum post
+        - GitHub (repo, search, or browsing)
+        - X / social media
+        - A friend forwarded it
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: q1-setup
+    attributes:
+      label: "Q1. Your setup"
+      description: Which AI agent(s) do you use with Godot, and which Godot version? Does the agent read your project files directly, or operate through MCP editor tools? Have you used the agent on actual scenes in this project? Roughly how many scenes and scripts does the project have (ballpark is fine)?
+    validations:
+      required: true
+  - type: textarea
+    id: q2-last-session
+    attributes:
+      label: "Q2. Your most recent session"
+      description: Tell us about your most recent working session with the agent on this project. Did anything interrupt it? Please anchor to that one session — roughly when it was, and what happened. If nothing interrupted it, say so; that answer counts.
+    validations:
+      required: true
+  - type: textarea
+    id: q3-what-next
+    attributes:
+      label: "Q3. What happened then?"
+      description: Walk us through what you did for the next few minutes after that point. What did you actually do, step by step, and roughly how long did it take? (If Q2 had no interruption, write "no interruption" and continue to Q4.)
+    validations:
+      required: true
+  - type: textarea
+    id: q4-where-tokens-go
+    attributes:
+      label: "Q4. Where do the tokens go?"
+      description: In a session like that, where do you think the tokens go? Answer from your own experience of your project — there is no right answer, and "no idea" is fine too.
+      placeholder: "Honestly, no idea."
+    validations:
+      required: true
+  - type: textarea
+    id: q5-past-changes
+    attributes:
+      label: "Q5. Anything you already changed?"
+      description: Before that day, had you ever changed anything in your setup because of context limits or quota? What exactly did you change, and did it help? If you never changed anything, say so.
+    validations:
+      required: true
+  - type: textarea
+    id: q5b-anything-missed
+    attributes:
+      label: "Q5b. Anything we should have asked?"
+      description: Is there anything about how your sessions with the agent go that we should have asked about but didn't? (Optional, but often the most interesting answer.)
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: |
+        ---
+        **Optional, 5-10 more minutes — run the profiler on your project.**
+
+        `godot-ctx` is a read-only script in this repo that profiles a
+        Godot project's token layout. Source is here so you can inspect
+        it first:
+        https://github.com/q2457286086-sys/godot-ctx/tree/5d4b1739ee550fae8a1947566397d8707d418d9b
+
+        It needs Python + one dependency (`pip install tiktoken`).
+        **No project files leave your machine.**
+        Exit code 1 with warnings is normal (it flags binary scenes).
+        If you run it before 12:00 noon CST, your numbers can join
+        the current review round; running it later still helps our
+        follow-up research.
+
+        If you run it, paste back just three things below: total tokens,
+        the `.tscn` share, and your top-3 files renamed **A / B / C**.
+        Please don't paste the `project_dir` line or full paths.
+  - type: textarea
+    id: q6-run-numbers
+    attributes:
+      label: "Q6. Profiler numbers (optional)"
+      description: Total tokens, .tscn share, and top-3 files renamed A/B/C. If you didn't run it, leave this empty — your Q1-Q5 answers still count.
+      placeholder: "total: ... / .tscn share: ...% / A: ..., B: ..., C: ..."
+    validations:
+      required: false
+  - type: textarea
+    id: q6-surprise
+    attributes:
+      label: "Q6b. Did anything surprise you? (optional)"
+      description: If you ran the profiler, did anything in those numbers surprise you? What?
+    validations:
+      required: false
+  - type: textarea
+    id: q6-next-session
+    attributes:
+      label: "Q6c. Next session (optional)"
+      description: Is there anything you would do differently in your next session because of those numbers? What, concretely?
+    validations:
+      required: false
+  - type: textarea
+    id: q6-next-questions
+    attributes:
+      label: "Q6d. Anything specific you'd like explained? (optional)"
+      description: If there is something specific about your numbers or your project's layout that you'd like explained, write it here. We read every answer; replies may come after our current review round.
+    validations:
+      required: false
+  - type: input
+    id: q7-snowball
+    attributes:
+      label: "Q7. Know someone else? (optional)"
+      description: Know someone else using AI agents with Godot who might be open to this? Please don't paste anyone's contact details — just say yes and we'll give you a short forwardable note.
+      placeholder: "yes / no"
+    validations:
+      required: false
