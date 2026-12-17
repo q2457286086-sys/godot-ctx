@@ -35,6 +35,8 @@ pip install tiktoken
 PYTHONPATH=src python -m godot_ctx profile /path/to/your/godot/project
 ```
 
+To try it immediately on the bundled sample project, run `godot-ctx profile tests/fixtures/mini_project`.
+
 - `profile` — token table per file type, top-10 token-eating files, noise breakdown (TileMap data, sub-resources, transforms, uid lines), plus an MCP tool-definition overhead estimate when an MCP config is present. Add `--json` for machine-readable output (schema-versioned, includes the full per-file list).
 - `brief` — compact project summary (scene tree, signals, autoloads, script signatures, graded `.tres` summaries) with before/after token counts; `--budget N` slices strictly to fit N tokens (header and footer included), keeping the main scene and autoloads first. `--keep-prop NAME` keeps extra scene properties.
 - `ignore` — copy-paste ignore rules generated from the profile: plain path list, `AGENTS.md` and `CLAUDE.md` snippets, and `.cursorignore`-style rules (`--format` to pick one, `--threshold` to tune). `project.godot` and scripts are never hard-ignored.
